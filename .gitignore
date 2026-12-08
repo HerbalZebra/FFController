@@ -1,0 +1,3 @@
+*.o
+src/xinput9_1_0.dll
+FFController.log
