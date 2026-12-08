@@ -20,7 +20,7 @@ Xbox controller support for the PC version of **Freedom Fighters** (Epic Games S
 
 ## Installing (players)
 
-1. Download `FFController_v1.8.zip` from [Releases](https://github.com/HerbalZebra/FFController/releases) (not the green Code > Download ZIP button, which is source code only).
+1. Download **[FFController_v1.8.zip](https://github.com/HerbalZebra/FFController/raw/main/download/FFController_v1.8.zip)**.
 2. Extract `xinput9_1_0.dll` and `FFController.ini` into the game folder, next to `Freedom.exe`
    (usually `C:\Program Files\Epic Games\FreedomFighters`).
 3. Connect your controller and start the game.
@@ -81,6 +81,7 @@ The output is `src/xinput9_1_0.dll`.
 
 ## Repository layout
 
+- `download/` - ready-to-use zip for players
 - `src/` - source (one C file), export list and build script
 - `FFController.ini` - default settings
 - `images/` - artwork for this page
